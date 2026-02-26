@@ -3,12 +3,11 @@ import time
 import sys
 import os
 
-SMTP_SERVER = "192.168.122.102"
+smtp_server = input("Enter a Victim IP: ")
+SMTP_SERVER =  smtp_server
+
 SMTP_PORT = 25
 
-# -----------------------------
-# قراءة المسار من الـ arguments
-# -----------------------------
 if len(sys.argv) != 2:
     print(f"Usage: python3 {sys.argv[0]} <wordlist>")
     sys.exit(1)
